@@ -1,0 +1,22 @@
+{
+    "login": "Login",
+    "register": "Register",
+    "username": "Username",
+    "password": "Password",
+    "dont_have_account": "Don't have an account? <a href='register.html'>Register here</a>",
+    "already_have_account": "Already have an account? <a href='login.html'>Login here</a>",
+    "find_my_location": "Find my location",
+    "logout": "Logout",
+    "admin": "Admin",
+    "bridges": "Bridges",
+    "tunnels": "Tunnels",
+    "roads": "Roads",
+    "a_bridge": "A bridge",
+    "a_tunnel": "A tunnel",
+    "a_road": "A road",
+    "invalid_username_or_password": "Invalid username or password",
+    "username_already_exists": "Username already exists",
+    "registration_successful": "Registration successful! Please login.",
+    "invalid_admin_credentials": "Invalid admin credentials",
+    "not_authorized": "You are not authorized to view this page."
+}

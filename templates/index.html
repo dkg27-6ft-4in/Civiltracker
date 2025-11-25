@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infrastructure Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+   integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
+   crossorigin=""/>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+</head>
+<body>
+    <div id="map"></div>
+    <div class="language-switcher-container">
+        <select id="language-switcher">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+        </select>
+    </div>
+    <button id="find-me" data-i18n="find_my_location">Find my location</button>
+    <button id="logout-button" data-i18n="logout">Logout</button>
+
+    <div id="search-filter-container">
+        <input type="text" id="search-input" placeholder="Search by name...">
+        <select id="filter-select">
+            <option value="all">All</option>
+            <option value="bridge">Bridge</option>
+            <option value="tunnel">Tunnel</option>
+            <option value="road">Road</option>
+        </select>
+    </div>
+
+    <form id="add-infrastructure-form">
+        <h3 data-i18n="add_infrastructure">Add Infrastructure</h3>
+        <input type="hidden" id="infrastructure-id">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="type" placeholder="Type" required>
+        <input type="text" id="latitude" placeholder="Latitude" required>
+        <input type="text" id="longitude" placeholder="Longitude" required>
+        <input type="text" id="description" placeholder="Description">
+        <button type="submit" data-i18n="add">Add</button>
+    </form>
+
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
+   integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA=="
+   crossorigin=""></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+    <script src="https://unpkg.com/i18next/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector/i18nextBrowserLanguageDetector.min.js"></script>
+    <script src="{{ url_for('static', filename='language.js') }}"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

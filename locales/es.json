@@ -1,0 +1,22 @@
+{
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "username": "Nombre de usuario",
+    "password": "Contraseña",
+    "dont_have_account": "¿No tienes una cuenta? <a href='register.html'>Registrate aquí</a>",
+    "already_have_account": "¿Ya tienes una cuenta? <a href='login.html'>Inicia sesión aquí</a>",
+    "find_my_location": "Encuentra mi ubicación",
+    "logout": "Cerrar sesión",
+    "admin": "Administrador",
+    "bridges": "Puentes",
+    "tunnels": "Túneles",
+    "roads": "Carreteras",
+    "a_bridge": "Un puente",
+    "a_tunnel": "Un túnel",
+    "a_road": "Una carretera",
+    "invalid_username_or_password": "Nombre de usuario o contraseña no válidos",
+    "username_already_exists": "El nombre de usuario ya existe",
+    "registration_successful": "¡Registro exitoso! Por favor Iniciar sesión.",
+    "invalid_admin_credentials": "Credenciales de administrador no válidas",
+    "not_authorized": "No estás autorizado para ver esta página."
+}

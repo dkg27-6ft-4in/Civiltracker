@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 data-i18n="login">Login</h1>
+        <form id="login-form">
+            <input type="text" id="username" data-i18n="username" placeholder="Username" required>
+            <input type="password" id="password" data-i18n="password" placeholder="Password" required>
+            <button type="submit" data-i18n="login">Login</button>
+        </form>
+        <p data-i18n="dont_have_account">Don't have an account? <a href="{{ url_for('register') }}">Register here</a></p>
+    </div>
+    <script src="https://unpkg.com/i18next/i18next.min.js"></script>
+    <script src="https://unpkg.com/i18next-browser-languagedetector/i18nextBrowserLanguageDetector.min.js"></script>
+    <script src="{{ url_for('static', filename='language.js') }}"></script>
+    <script src="{{ url_for('static', filename='auth.js') }}"></script>
+</body>
+</html>
